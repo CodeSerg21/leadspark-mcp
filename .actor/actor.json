@@ -1,0 +1,23 @@
+{
+  "actorSpecification": 1,
+  "name": "leadspark-mcp",
+  "title": "LeadSpark MCP - Company & Contact Enrichment",
+  "description": "Research any company or person from your AI IDE. Get company info, tech stack, contacts, and emails via MCP protocol.",
+  "version": "1.0.0",
+  "buildTag": "latest",
+  "environmentVariables": [
+    {
+      "name": "GITHUB_TOKEN",
+      "description": "Optional GitHub personal access token for higher rate limits",
+      "isSecret": true
+    },
+    {
+      "name": "HUNTER_API_KEY",
+      "description": "Optional Hunter.io API key for email verification",
+      "isSecret": true
+    }
+  ],
+  "usesStandbyMode": true,
+  "webServerMcpPath": "/mcp",
+  "dockerfile": "./Dockerfile"
+}

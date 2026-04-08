@@ -1,0 +1,17 @@
+[
+  {
+    "name": "company-lookup",
+    "description": "Full company research and enrichment from domain or name",
+    "priceUsd": 0.10
+  },
+  {
+    "name": "contact-search",
+    "description": "Find key people and email addresses at a company",
+    "priceUsd": 0.15
+  },
+  {
+    "name": "tech-stack-lookup",
+    "description": "Detect technologies used on a website",
+    "priceUsd": 0.05
+  }
+]
